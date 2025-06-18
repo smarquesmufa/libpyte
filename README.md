@@ -3,7 +3,7 @@
 
 English follows Japanese.
 
-# アレをめっちゃカラフルにしたい
+# RoboCup
 
 ## アレ↓
 ![screenshot 2014-11-23 20 16 34](https://cloud.githubusercontent.com/assets/5266933/5160881/bcb571fc-734d-11e4-95fa-53c4d2623e61.png)
